@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedCRM — Medical Store CRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">＋</div>
+        <div>
+          <p class="brand-name">MedCRM</p>
+          <p class="brand-tag">Medical Store</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="nav-item active" href="#"><span class="nav-ico">▣</span> Dashboard</a>
+        <a class="nav-item" href="#"><span class="nav-ico">☻</span> Customers</a>
+        <a class="nav-item" href="#"><span class="nav-ico">🧾</span> Invoices</a>
+        <a class="nav-item" href="#"><span class="nav-ico">🔔</span> Follow-ups</a>
+        <a class="nav-item" href="#"><span class="nav-ico">🚚</span> Deliveries</a>
+        <a class="nav-item" href="#"><span class="nav-ico">💊</span> Medicines</a>
+        <a class="nav-item" href="#"><span class="nav-ico">💬</span> WhatsApp Agent</a>
+        <a class="nav-item" href="#"><span class="nav-ico">📚</span> Knowledge Base</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="avatar">AD</div>
+        <div>
+          <p class="foot-name">Admin</p>
+          <p class="foot-mail">admin@medstore.in</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="main">
+      <header class="topbar">
+        <div>
+          <h2 class="page-title">Dashboard</h2>
+          <p class="page-sub">Overview of your store activity</p>
+        </div>
+        <div class="topbar-actions">
+          <input class="search" type="text" placeholder="Search customers, invoices…" />
+          <button class="btn-primary">+ Upload Invoice</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- Welcome banner -->
+        <section class="banner">
+          <div class="banner-inner">
+            <h1>Good day, Admin 👋</h1>
+            <p>You have <b>2 refill reminders due</b> and <b>3 active deliveries</b> today.</p>
+            <div class="banner-cta">
+              <a class="chip chip-light" href="#">🔔 Review Follow-ups</a>
+              <a class="chip chip-ghost" href="#">Upload Invoice</a>
+            </div>
+          </div>
+          <span class="blob blob-1"></span>
+          <span class="blob blob-2"></span>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats">
+          <div class="stat">
+            <div class="stat-ico ico-primary">☻</div>
+            <p class="stat-label">Total Customers</p>
+            <p class="stat-value">388</p>
+            <p class="stat-change up">▲ 8% vs last week</p>
+          </div>
+          <div class="stat">
+            <div class="stat-ico ico-amber">🔔</div>
+            <p class="stat-label">Reminders Due</p>
+            <p class="stat-value">2</p>
+            <p class="stat-change down">▼ 3% vs last week</p>
+          </div>
+          <div class="stat">
+            <div class="stat-ico ico-blue">🚚</div>
+            <p class="stat-label">Active Deliveries</p>
+            <p class="stat-value">3</p>
+            <p class="stat-change up">▲ 12% vs last week</p>
+          </div>
+          <div class="stat">
+            <div class="stat-ico ico-violet">💬</div>
+            <p class="stat-label">Messages (7d)</p>
+            <p class="stat-value">2,010</p>
+            <p class="stat-change up">▲ 18% vs last week</p>
+          </div>
+        </section>
+
+        <!-- Charts row -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>WhatsApp Activity</h3>
+                <p class="muted">Messages sent vs. customer replies</p>
+              </div>
+              <span class="badge badge-success">▲ +18% this week</span>
+            </div>
+            <div class="chart">
+              <div class="bar-col"><span class="bar sent" style="height:54%"></span><span class="bar rep" style="height:23%"></span><em>Mon</em></div>
+              <div class="bar-col"><span class="bar sent" style="height:68%"></span><span class="bar rep" style="height:32%"></span><em>Tue</em></div>
+              <div class="bar-col"><span class="bar sent" style="height:59%"></span><span class="bar rep" style="height:27%"></span><em>Wed</em></div>
+              <div class="bar-col"><span class="bar sent" style="height:88%"></span><span class="bar rep" style="height:46%"></span><em>Thu</em></div>
+              <div class="bar-col"><span class="bar sent" style="height:100%"></span><span class="bar rep" style="height:54%"></span><em>Fri</em></div>
+              <div class="bar-col"><span class="bar sent" style="height:78%"></span><span class="bar rep" style="height:37%"></span><em>Sat</em></div>
+              <div class="bar-col"><span class="bar sent" style="height:44%"></span><span class="bar rep" style="height:17%"></span><em>Sun</em></div>
+            </div>
+            <div class="legend">
+              <span><i class="dot dot-sent"></i> Sent</span>
+              <span><i class="dot dot-rep"></i> Replies</span>
+            </div>
+          </div>
+
+          <!-- Refill funnel -->
+          <div class="card">
+            <h3>Refill Funnel</h3>
+            <p class="muted mb">Last 30 days</p>
+            <div class="funnel">
+              <div class="funnel-row">
+                <div class="funnel-top"><span>Reminded</span><b>142</b></div>
+                <div class="track"><span class="fill f1" style="width:100%"></span></div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-top"><span>Reordered</span><b>89</b></div>
+                <div class="track"><span class="fill f2" style="width:63%"></span></div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-top"><span>Delivered</span><b>81</b></div>
+                <div class="track"><span class="fill f3" style="width:57%"></span></div>
+              </div>
+            </div>
+            <p class="funnel-note"><b class="green">57%</b> of reminders converted to a reorder.</p>
+          </div>
+        </section>
+
+        <!-- Bottom row -->
+        <section class="grid-2">
+          <!-- Due now -->
+          <div class="card list-card">
+            <div class="list-head">
+              <h3>⚠ Reminders Due Now</h3>
+              <a href="#" class="link">View all →</a>
+            </div>
+            <div class="list">
+              <div class="row">
+                <div class="avatar sm av-teal">SM</div>
+                <div class="row-main"><p class="row-title">Suresh Menon</p><p class="row-sub">Atorvastatin 10mg</p></div>
+                <span class="badge badge-danger">⏱ 2 days ago</span>
+              </div>
+              <div class="row">
+                <div class="avatar sm av-rose">DG</div>
+                <div class="row-main"><p class="row-title">Deepak Gupta</p><p class="row-sub">Glimepiride 2mg</p></div>
+                <span class="badge badge-danger">⏱ 5 days ago</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming -->
+          <div class="card list-card">
+            <div class="list-head">
+              <h3>✔ Upcoming Refills</h3>
+              <a href="#" class="link">Schedule →</a>
+            </div>
+            <div class="list">
+              <div class="row">
+                <div class="avatar sm av-blue">RV</div>
+                <div class="row-main"><p class="row-title">Rahul Verma</p><p class="row-sub">Metformin 500mg · 90-day supply</p></div>
+                <span class="row-when">in 77 days</span>
+              </div>
+              <div class="row">
+                <div class="avatar sm av-violet">PM</div>
+                <div class="row-main"><p class="row-title">Pooja Mishra</p><p class="row-sub">Folic Acid 5mg · 90-day supply</p></div>
+                <span class="row-when">in 79 days</span>
+              </div>
+              <div class="row">
+                <div class="avatar sm av-amber">AD</div>
+                <div class="row-main"><p class="row-title">Anita Desai</p><p class="row-sub">Thyronorm 50mcg · 120-day supply</p></div>
+                <span class="row-when">in 111 days</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
